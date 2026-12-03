@@ -50,6 +50,17 @@ python -m eda_diff.server
 
 详见 [docs/测试案例设计.md](docs/测试案例设计.md)。三个案例覆盖：无害改版 / 有害改版 / 大版本迁移。
 
+### 真实工程验证
+
+`tests/fixtures/real/case1_old` 与 `case1_new` 是通过 `lceda-pro` CLI 实际创建、
+修改并落盘的 `.eprj3` 工程（JLCEDA Pro 4.1.123），不是手工构造的假数据。
+
+```bash
+python -m eda_diff.cli risk tests/fixtures/real/case1_old tests/fixtures/real/case1_new
+```
+
+实测结果：正确检出 R1 由 1kΩ 改为 2.2kΩ、新增 R2（10kΩ），风险等级 CLEAN。
+
 ## 目标验收表
 
 详见 [docs/目标验收表.md](docs/目标验收表.md)。
