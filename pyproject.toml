@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eda-diff-mcp"
+version = "0.1.0"
+description = "Structured ECO diff and risk review for EasyEDA Pro .eprj3 projects, exposed as MCP tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+eda-diff = "eda_diff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

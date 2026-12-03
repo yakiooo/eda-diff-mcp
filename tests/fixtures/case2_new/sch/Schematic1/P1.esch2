@@ -1,0 +1,18 @@
+{"type":"DOCHEAD","ticket":1,"id":"a649fbf4ec91409b"}||{"docType":"SCH_PAGE","uuid":"e920f3fdc74a49c4"}|
+{"type":"COMPONENT","ticket":2,"id":"5559c7e1acdf4398"}||{"partId":"C2977051.1","x":400,"y":610}|
+{"type":"ATTR","ticket":3,"id":"f13534d2aa3247d0"}||{"key":"Designator","value":"U1","parentId":"5559c7e1acdf4398"}|
+{"type":"ATTR","ticket":4,"id":"efcf8461d5ae456f"}||{"key":"Value","value":"CH32V203C8T6","parentId":"5559c7e1acdf4398"}|
+{"type":"ATTR","ticket":5,"id":"40868955d2894fcb"}||{"key":"Supplier Part","value":"C2977051","parentId":"5559c7e1acdf4398"}|
+{"type":"COMPONENT","ticket":6,"id":"e4b6488368294153"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":7,"id":"f2a983392af74887"}||{"key":"Designator","value":"R1","parentId":"e4b6488368294153"}|
+{"type":"ATTR","ticket":8,"id":"9530ba0a93e64eb0"}||{"key":"Value","value":"1kOhm","parentId":"e4b6488368294153"}|
+{"type":"ATTR","ticket":9,"id":"b9fc45b2fb844614"}||{"key":"Supplier Part","value":"C21190","parentId":"e4b6488368294153"}|
+{"type":"COMPONENT","ticket":10,"id":"f6849619e1e74ca9"}||{"partId":"C165077.1","x":400,"y":610}|
+{"type":"ATTR","ticket":11,"id":"1978dbf2a5954dfc"}||{"key":"Designator","value":"J1","parentId":"f6849619e1e74ca9"}|
+{"type":"ATTR","ticket":12,"id":"d262f155f6dc4594"}||{"key":"Value","value":"USB_C","parentId":"f6849619e1e74ca9"}|
+{"type":"ATTR","ticket":13,"id":"980912f82be04dff"}||{"key":"Supplier Part","value":"C165077","parentId":"f6849619e1e74ca9"}|
+{"type":"NET","ticket":14,"id":"2483aefba4f84e30"}||{"name":"VCC","members":[]}|
+{"type":"NET","ticket":15,"id":"8702788ea6464de2"}||{"name":"GND","members":[]}|
+{"type":"NET","ticket":16,"id":"87aee26756934f8b"}||{"name":"LED_ANODE","members":[]}|
+{"type":"NET","ticket":17,"id":"051885b36221469d"}||{"name":"LED_CATHODE","members":[]}|
+{"type":"NET","ticket":18,"id":"8015b7f7b2914d3b"}||{"name":"3V3","members":["C3.1"]}|

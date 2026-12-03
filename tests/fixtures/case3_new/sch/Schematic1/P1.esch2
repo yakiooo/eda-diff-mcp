@@ -1,0 +1,248 @@
+{"type":"DOCHEAD","ticket":1,"id":"9714bee1303840c9"}||{"docType":"SCH_PAGE","uuid":"f568d890683447fb"}|
+{"type":"COMPONENT","ticket":2,"id":"aca6336a72244988"}||{"partId":"C2977051.1","x":400,"y":610}|
+{"type":"ATTR","ticket":3,"id":"92bc95fa66df4076"}||{"key":"Designator","value":"U1","parentId":"aca6336a72244988"}|
+{"type":"ATTR","ticket":4,"id":"357efee9a50d403a"}||{"key":"Value","value":"CH32V203C6T6","parentId":"aca6336a72244988"}|
+{"type":"ATTR","ticket":5,"id":"caba2e65c2ca450d"}||{"key":"Supplier Part","value":"C2977051","parentId":"aca6336a72244988"}|
+{"type":"COMPONENT","ticket":6,"id":"c1f93b2e7e0d4019"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":7,"id":"8b95bef951244697"}||{"key":"Designator","value":"R7","parentId":"c1f93b2e7e0d4019"}|
+{"type":"ATTR","ticket":8,"id":"d9d5b6aa36234042"}||{"key":"Value","value":"1kOhm","parentId":"c1f93b2e7e0d4019"}|
+{"type":"ATTR","ticket":9,"id":"bbabe9f1a5ca42d6"}||{"key":"Supplier Part","value":"C21190","parentId":"c1f93b2e7e0d4019"}|
+{"type":"COMPONENT","ticket":10,"id":"c92d847a52704ee5"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":11,"id":"3cf6820de6d74c11"}||{"key":"Designator","value":"R8","parentId":"c92d847a52704ee5"}|
+{"type":"ATTR","ticket":12,"id":"63cdc844e24a4da2"}||{"key":"Value","value":"1kOhm","parentId":"c92d847a52704ee5"}|
+{"type":"ATTR","ticket":13,"id":"9e43736563554c0d"}||{"key":"Supplier Part","value":"C21190","parentId":"c92d847a52704ee5"}|
+{"type":"COMPONENT","ticket":14,"id":"c28b12c9ed0a48a4"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":15,"id":"204aebbae5524a42"}||{"key":"Designator","value":"R9","parentId":"c28b12c9ed0a48a4"}|
+{"type":"ATTR","ticket":16,"id":"e75d5e2ceb2c4d11"}||{"key":"Value","value":"1kOhm","parentId":"c28b12c9ed0a48a4"}|
+{"type":"ATTR","ticket":17,"id":"fbef839453ed40b3"}||{"key":"Supplier Part","value":"C21190","parentId":"c28b12c9ed0a48a4"}|
+{"type":"COMPONENT","ticket":18,"id":"bba7d5a369ef4ea8"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":19,"id":"6a6c6cc9c689435c"}||{"key":"Designator","value":"R10","parentId":"bba7d5a369ef4ea8"}|
+{"type":"ATTR","ticket":20,"id":"fcadefc7869841b9"}||{"key":"Value","value":"1kOhm","parentId":"bba7d5a369ef4ea8"}|
+{"type":"ATTR","ticket":21,"id":"76cb685810414a89"}||{"key":"Supplier Part","value":"C21190","parentId":"bba7d5a369ef4ea8"}|
+{"type":"COMPONENT","ticket":22,"id":"57fa4b9cfdd9447a"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":23,"id":"6cee2b1350b94e24"}||{"key":"Designator","value":"R11","parentId":"57fa4b9cfdd9447a"}|
+{"type":"ATTR","ticket":24,"id":"0858ba957a5f4418"}||{"key":"Value","value":"1kOhm","parentId":"57fa4b9cfdd9447a"}|
+{"type":"ATTR","ticket":25,"id":"91501a753c0a43bd"}||{"key":"Supplier Part","value":"C21190","parentId":"57fa4b9cfdd9447a"}|
+{"type":"COMPONENT","ticket":26,"id":"d919a45bab6a422d"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":27,"id":"9f273c3f281246c5"}||{"key":"Designator","value":"R12","parentId":"d919a45bab6a422d"}|
+{"type":"ATTR","ticket":28,"id":"b9385ea3a3c94417"}||{"key":"Value","value":"1kOhm","parentId":"d919a45bab6a422d"}|
+{"type":"ATTR","ticket":29,"id":"c96eda5348cc4961"}||{"key":"Supplier Part","value":"C21190","parentId":"d919a45bab6a422d"}|
+{"type":"COMPONENT","ticket":30,"id":"440c771673384f09"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":31,"id":"3589b8b9a7864e4e"}||{"key":"Designator","value":"R13","parentId":"440c771673384f09"}|
+{"type":"ATTR","ticket":32,"id":"ac2184c500e2409f"}||{"key":"Value","value":"1kOhm","parentId":"440c771673384f09"}|
+{"type":"ATTR","ticket":33,"id":"43eadacdcda9484c"}||{"key":"Supplier Part","value":"C21190","parentId":"440c771673384f09"}|
+{"type":"COMPONENT","ticket":34,"id":"3f7cde16d55e4a4a"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":35,"id":"02893d16439b41c7"}||{"key":"Designator","value":"R14","parentId":"3f7cde16d55e4a4a"}|
+{"type":"ATTR","ticket":36,"id":"c460023c7ad04a51"}||{"key":"Value","value":"1kOhm","parentId":"3f7cde16d55e4a4a"}|
+{"type":"ATTR","ticket":37,"id":"f2d88558ea604bac"}||{"key":"Supplier Part","value":"C21190","parentId":"3f7cde16d55e4a4a"}|
+{"type":"COMPONENT","ticket":38,"id":"f61ad2763aab4a5f"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":39,"id":"309cea7b454d4ca3"}||{"key":"Designator","value":"R15","parentId":"f61ad2763aab4a5f"}|
+{"type":"ATTR","ticket":40,"id":"b9baa07987e746e6"}||{"key":"Value","value":"1kOhm","parentId":"f61ad2763aab4a5f"}|
+{"type":"ATTR","ticket":41,"id":"f19d71f292914fa8"}||{"key":"Supplier Part","value":"C21190","parentId":"f61ad2763aab4a5f"}|
+{"type":"COMPONENT","ticket":42,"id":"9333fdc4341c47e7"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":43,"id":"36f899f31cfc4bcb"}||{"key":"Designator","value":"R16","parentId":"9333fdc4341c47e7"}|
+{"type":"ATTR","ticket":44,"id":"56406cdb8aad4def"}||{"key":"Value","value":"1kOhm","parentId":"9333fdc4341c47e7"}|
+{"type":"ATTR","ticket":45,"id":"7a0466700e6748c3"}||{"key":"Supplier Part","value":"C21190","parentId":"9333fdc4341c47e7"}|
+{"type":"COMPONENT","ticket":46,"id":"6c7b83917f9648f2"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":47,"id":"6f1d9173a21a4e77"}||{"key":"Designator","value":"R17","parentId":"6c7b83917f9648f2"}|
+{"type":"ATTR","ticket":48,"id":"e159f620c7f14d1b"}||{"key":"Value","value":"1kOhm","parentId":"6c7b83917f9648f2"}|
+{"type":"ATTR","ticket":49,"id":"eb3f152f31314634"}||{"key":"Supplier Part","value":"C21190","parentId":"6c7b83917f9648f2"}|
+{"type":"COMPONENT","ticket":50,"id":"4c65a137748f44f4"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":51,"id":"5ced13b6a1204a2f"}||{"key":"Designator","value":"R18","parentId":"4c65a137748f44f4"}|
+{"type":"ATTR","ticket":52,"id":"3077c5da6dca48ba"}||{"key":"Value","value":"1kOhm","parentId":"4c65a137748f44f4"}|
+{"type":"ATTR","ticket":53,"id":"ab71237d12be483c"}||{"key":"Supplier Part","value":"C21190","parentId":"4c65a137748f44f4"}|
+{"type":"COMPONENT","ticket":54,"id":"cef7d35a8baa4887"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":55,"id":"6ed0c099bbaf459d"}||{"key":"Designator","value":"R19","parentId":"cef7d35a8baa4887"}|
+{"type":"ATTR","ticket":56,"id":"876f6b382cef4f58"}||{"key":"Value","value":"1kOhm","parentId":"cef7d35a8baa4887"}|
+{"type":"ATTR","ticket":57,"id":"32458bd8b8e74925"}||{"key":"Supplier Part","value":"C21190","parentId":"cef7d35a8baa4887"}|
+{"type":"COMPONENT","ticket":58,"id":"e05694b5bf7c4fd9"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":59,"id":"498a7bf2838e45f2"}||{"key":"Designator","value":"R20","parentId":"e05694b5bf7c4fd9"}|
+{"type":"ATTR","ticket":60,"id":"c8e7e7f861d74748"}||{"key":"Value","value":"1kOhm","parentId":"e05694b5bf7c4fd9"}|
+{"type":"ATTR","ticket":61,"id":"8d36d47c1eb5479a"}||{"key":"Supplier Part","value":"C21190","parentId":"e05694b5bf7c4fd9"}|
+{"type":"COMPONENT","ticket":62,"id":"f72d97dd49814274"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":63,"id":"fd85aa8091bc4cd8"}||{"key":"Designator","value":"R21","parentId":"f72d97dd49814274"}|
+{"type":"ATTR","ticket":64,"id":"8172085245c8459b"}||{"key":"Value","value":"1kOhm","parentId":"f72d97dd49814274"}|
+{"type":"ATTR","ticket":65,"id":"3900fc0e95de480a"}||{"key":"Supplier Part","value":"C21190","parentId":"f72d97dd49814274"}|
+{"type":"COMPONENT","ticket":66,"id":"e46271c8831c4c2e"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":67,"id":"02b1d46963384aa2"}||{"key":"Designator","value":"R22","parentId":"e46271c8831c4c2e"}|
+{"type":"ATTR","ticket":68,"id":"97d257b400ee4cd2"}||{"key":"Value","value":"1kOhm","parentId":"e46271c8831c4c2e"}|
+{"type":"ATTR","ticket":69,"id":"339a450e848a400a"}||{"key":"Supplier Part","value":"C21190","parentId":"e46271c8831c4c2e"}|
+{"type":"COMPONENT","ticket":70,"id":"05fbcf5789664c87"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":71,"id":"a15e1f7ca1bf45ce"}||{"key":"Designator","value":"R23","parentId":"05fbcf5789664c87"}|
+{"type":"ATTR","ticket":72,"id":"38f6ad730e8847e6"}||{"key":"Value","value":"1kOhm","parentId":"05fbcf5789664c87"}|
+{"type":"ATTR","ticket":73,"id":"e3e6eb48387b4a16"}||{"key":"Supplier Part","value":"C21190","parentId":"05fbcf5789664c87"}|
+{"type":"COMPONENT","ticket":74,"id":"7e353264cdf5481b"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":75,"id":"dbe697ba46f44a18"}||{"key":"Designator","value":"R24","parentId":"7e353264cdf5481b"}|
+{"type":"ATTR","ticket":76,"id":"9dad4856ba3b45db"}||{"key":"Value","value":"1kOhm","parentId":"7e353264cdf5481b"}|
+{"type":"ATTR","ticket":77,"id":"1660c8e869b5414c"}||{"key":"Supplier Part","value":"C21190","parentId":"7e353264cdf5481b"}|
+{"type":"COMPONENT","ticket":78,"id":"571f0f93a3bf4816"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":79,"id":"ad32f583fb724126"}||{"key":"Designator","value":"R25","parentId":"571f0f93a3bf4816"}|
+{"type":"ATTR","ticket":80,"id":"8dfd028b2ccf4d3b"}||{"key":"Value","value":"1kOhm","parentId":"571f0f93a3bf4816"}|
+{"type":"ATTR","ticket":81,"id":"7a1ddfb7c4bc4c8a"}||{"key":"Supplier Part","value":"C21190","parentId":"571f0f93a3bf4816"}|
+{"type":"COMPONENT","ticket":82,"id":"6dfd5e174a8f4fda"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":83,"id":"5b8a684836594bfd"}||{"key":"Designator","value":"R26","parentId":"6dfd5e174a8f4fda"}|
+{"type":"ATTR","ticket":84,"id":"0fc7d6c573514560"}||{"key":"Value","value":"1kOhm","parentId":"6dfd5e174a8f4fda"}|
+{"type":"ATTR","ticket":85,"id":"ecf8868c01ee49c0"}||{"key":"Supplier Part","value":"C21190","parentId":"6dfd5e174a8f4fda"}|
+{"type":"COMPONENT","ticket":86,"id":"eaf18939fae54be5"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":87,"id":"7231523d43944b9e"}||{"key":"Designator","value":"R27","parentId":"eaf18939fae54be5"}|
+{"type":"ATTR","ticket":88,"id":"f543d950b9024c70"}||{"key":"Value","value":"1kOhm","parentId":"eaf18939fae54be5"}|
+{"type":"ATTR","ticket":89,"id":"c660c687f045493e"}||{"key":"Supplier Part","value":"C21190","parentId":"eaf18939fae54be5"}|
+{"type":"COMPONENT","ticket":90,"id":"5c7e2d25d4e24155"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":91,"id":"84d5e369326d4e3f"}||{"key":"Designator","value":"R28","parentId":"5c7e2d25d4e24155"}|
+{"type":"ATTR","ticket":92,"id":"f5adb3021d8b4fe1"}||{"key":"Value","value":"1kOhm","parentId":"5c7e2d25d4e24155"}|
+{"type":"ATTR","ticket":93,"id":"6117148d8f9d47f1"}||{"key":"Supplier Part","value":"C21190","parentId":"5c7e2d25d4e24155"}|
+{"type":"COMPONENT","ticket":94,"id":"fb8229b0d1d14051"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":95,"id":"67c5daa5b5424a4c"}||{"key":"Designator","value":"R29","parentId":"fb8229b0d1d14051"}|
+{"type":"ATTR","ticket":96,"id":"8c68a836de444ecf"}||{"key":"Value","value":"1kOhm","parentId":"fb8229b0d1d14051"}|
+{"type":"ATTR","ticket":97,"id":"d66a4607642643de"}||{"key":"Supplier Part","value":"C21190","parentId":"fb8229b0d1d14051"}|
+{"type":"COMPONENT","ticket":98,"id":"41a9627a07c94d1a"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":99,"id":"f615771f08e443ef"}||{"key":"Designator","value":"R30","parentId":"41a9627a07c94d1a"}|
+{"type":"ATTR","ticket":100,"id":"bed7c5254ca64cff"}||{"key":"Value","value":"1kOhm","parentId":"41a9627a07c94d1a"}|
+{"type":"ATTR","ticket":101,"id":"8c915f8aac464eae"}||{"key":"Supplier Part","value":"C21190","parentId":"41a9627a07c94d1a"}|
+{"type":"COMPONENT","ticket":102,"id":"baaa7dfd6304448f"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":103,"id":"6c0a4d84cf3446c4"}||{"key":"Designator","value":"R31","parentId":"baaa7dfd6304448f"}|
+{"type":"ATTR","ticket":104,"id":"fba078b97e864aca"}||{"key":"Value","value":"1kOhm","parentId":"baaa7dfd6304448f"}|
+{"type":"ATTR","ticket":105,"id":"e225049d0b8442ba"}||{"key":"Supplier Part","value":"C21190","parentId":"baaa7dfd6304448f"}|
+{"type":"COMPONENT","ticket":106,"id":"0243f39045cc4cfa"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":107,"id":"85ce56072fdd49a2"}||{"key":"Designator","value":"R32","parentId":"0243f39045cc4cfa"}|
+{"type":"ATTR","ticket":108,"id":"70da3e1464474ffe"}||{"key":"Value","value":"1kOhm","parentId":"0243f39045cc4cfa"}|
+{"type":"ATTR","ticket":109,"id":"94795a5f26144a43"}||{"key":"Supplier Part","value":"C21190","parentId":"0243f39045cc4cfa"}|
+{"type":"COMPONENT","ticket":110,"id":"603954625e814858"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":111,"id":"2367678b25234571"}||{"key":"Designator","value":"R33","parentId":"603954625e814858"}|
+{"type":"ATTR","ticket":112,"id":"b36cca1a44ad4360"}||{"key":"Value","value":"1kOhm","parentId":"603954625e814858"}|
+{"type":"ATTR","ticket":113,"id":"3b044871a33c44ce"}||{"key":"Supplier Part","value":"C21190","parentId":"603954625e814858"}|
+{"type":"COMPONENT","ticket":114,"id":"718422bec2d74f8f"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":115,"id":"f0fb56437b404bf6"}||{"key":"Designator","value":"R34","parentId":"718422bec2d74f8f"}|
+{"type":"ATTR","ticket":116,"id":"0ec390c4090e4a8c"}||{"key":"Value","value":"1kOhm","parentId":"718422bec2d74f8f"}|
+{"type":"ATTR","ticket":117,"id":"713018ca24c244ae"}||{"key":"Supplier Part","value":"C21190","parentId":"718422bec2d74f8f"}|
+{"type":"COMPONENT","ticket":118,"id":"2652f99a99c64fc9"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":119,"id":"3753cfa8f4504b50"}||{"key":"Designator","value":"R35","parentId":"2652f99a99c64fc9"}|
+{"type":"ATTR","ticket":120,"id":"1e8bcedfabfe4c7e"}||{"key":"Value","value":"1kOhm","parentId":"2652f99a99c64fc9"}|
+{"type":"ATTR","ticket":121,"id":"4f16a800a7e54e34"}||{"key":"Supplier Part","value":"C21190","parentId":"2652f99a99c64fc9"}|
+{"type":"COMPONENT","ticket":122,"id":"371d08e4bf234dab"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":123,"id":"7d24d4f3aed24cb6"}||{"key":"Designator","value":"R36","parentId":"371d08e4bf234dab"}|
+{"type":"ATTR","ticket":124,"id":"7a31355d333d4015"}||{"key":"Value","value":"1kOhm","parentId":"371d08e4bf234dab"}|
+{"type":"ATTR","ticket":125,"id":"3dc3d1f101484c8f"}||{"key":"Supplier Part","value":"C21190","parentId":"371d08e4bf234dab"}|
+{"type":"COMPONENT","ticket":126,"id":"28e088203b7042ae"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":127,"id":"58d0356a486d4173"}||{"key":"Designator","value":"R37","parentId":"28e088203b7042ae"}|
+{"type":"ATTR","ticket":128,"id":"0f1e5994d63b479b"}||{"key":"Value","value":"1kOhm","parentId":"28e088203b7042ae"}|
+{"type":"ATTR","ticket":129,"id":"b08d1e6cf7e6445d"}||{"key":"Supplier Part","value":"C21190","parentId":"28e088203b7042ae"}|
+{"type":"COMPONENT","ticket":130,"id":"38bbab4379134fdb"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":131,"id":"d4bacd11f1f2444f"}||{"key":"Designator","value":"R38","parentId":"38bbab4379134fdb"}|
+{"type":"ATTR","ticket":132,"id":"9ff1de6b57c84409"}||{"key":"Value","value":"1kOhm","parentId":"38bbab4379134fdb"}|
+{"type":"ATTR","ticket":133,"id":"12420d3f8a6b4dce"}||{"key":"Supplier Part","value":"C21190","parentId":"38bbab4379134fdb"}|
+{"type":"COMPONENT","ticket":134,"id":"42fbb0539dd843ec"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":135,"id":"b9f6c7e2a3f84d92"}||{"key":"Designator","value":"R39","parentId":"42fbb0539dd843ec"}|
+{"type":"ATTR","ticket":136,"id":"a4267e05fe6a4392"}||{"key":"Value","value":"1kOhm","parentId":"42fbb0539dd843ec"}|
+{"type":"ATTR","ticket":137,"id":"dd47c913033b4b4c"}||{"key":"Supplier Part","value":"C21190","parentId":"42fbb0539dd843ec"}|
+{"type":"COMPONENT","ticket":138,"id":"2d72ac34db5d4382"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":139,"id":"a3268bdf47554076"}||{"key":"Designator","value":"R40","parentId":"2d72ac34db5d4382"}|
+{"type":"ATTR","ticket":140,"id":"eaa1523af5b64a81"}||{"key":"Value","value":"1kOhm","parentId":"2d72ac34db5d4382"}|
+{"type":"ATTR","ticket":141,"id":"c1e0c8d824b444ac"}||{"key":"Supplier Part","value":"C21190","parentId":"2d72ac34db5d4382"}|
+{"type":"COMPONENT","ticket":142,"id":"01d7dd74b0114c8a"}||{"partId":"C21190.1","x":400,"y":610}|
+{"type":"ATTR","ticket":143,"id":"f82fde063e7c43a8"}||{"key":"Designator","value":"R41","parentId":"01d7dd74b0114c8a"}|
+{"type":"ATTR","ticket":144,"id":"95e95e82c9d34545"}||{"key":"Value","value":"1kOhm","parentId":"01d7dd74b0114c8a"}|
+{"type":"ATTR","ticket":145,"id":"1e6635279b474411"}||{"key":"Supplier Part","value":"C21190","parentId":"01d7dd74b0114c8a"}|
+{"type":"COMPONENT","ticket":146,"id":"7308cd1ce3f84e1b"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":147,"id":"0669b99e872949c0"}||{"key":"Designator","value":"TP1","parentId":"7308cd1ce3f84e1b"}|
+{"type":"ATTR","ticket":148,"id":"d7dee6d97ecd415f"}||{"key":"Value","value":"TestPoint","parentId":"7308cd1ce3f84e1b"}|
+{"type":"COMPONENT","ticket":149,"id":"56a74290609b44eb"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":150,"id":"d3930e4566bb492b"}||{"key":"Designator","value":"TP2","parentId":"56a74290609b44eb"}|
+{"type":"ATTR","ticket":151,"id":"1f0527af008b4b74"}||{"key":"Value","value":"TestPoint","parentId":"56a74290609b44eb"}|
+{"type":"COMPONENT","ticket":152,"id":"9818ff6b5c364b8a"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":153,"id":"e7a224e5a7c44375"}||{"key":"Designator","value":"TP3","parentId":"9818ff6b5c364b8a"}|
+{"type":"ATTR","ticket":154,"id":"ec82173cceeb4a8f"}||{"key":"Value","value":"TestPoint","parentId":"9818ff6b5c364b8a"}|
+{"type":"COMPONENT","ticket":155,"id":"77f903a26c87454e"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":156,"id":"36c587d380ae4542"}||{"key":"Designator","value":"TP4","parentId":"77f903a26c87454e"}|
+{"type":"ATTR","ticket":157,"id":"5ac3894ead124647"}||{"key":"Value","value":"TestPoint","parentId":"77f903a26c87454e"}|
+{"type":"COMPONENT","ticket":158,"id":"e7844cb61d3d4fe4"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":159,"id":"732301e5a6af469a"}||{"key":"Designator","value":"TP5","parentId":"e7844cb61d3d4fe4"}|
+{"type":"ATTR","ticket":160,"id":"babbe2bae0394fcd"}||{"key":"Value","value":"TestPoint","parentId":"e7844cb61d3d4fe4"}|
+{"type":"COMPONENT","ticket":161,"id":"b8606a98f020453a"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":162,"id":"8c1e75534b0742ee"}||{"key":"Designator","value":"TP6","parentId":"b8606a98f020453a"}|
+{"type":"ATTR","ticket":163,"id":"39cc843c35924728"}||{"key":"Value","value":"TestPoint","parentId":"b8606a98f020453a"}|
+{"type":"COMPONENT","ticket":164,"id":"26920807eb044d94"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":165,"id":"4f2f23e215a7443a"}||{"key":"Designator","value":"TP7","parentId":"26920807eb044d94"}|
+{"type":"ATTR","ticket":166,"id":"d70631a8ef8b4b63"}||{"key":"Value","value":"TestPoint","parentId":"26920807eb044d94"}|
+{"type":"COMPONENT","ticket":167,"id":"ccc5c86cd73c4cae"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":168,"id":"d47e35c1655d421f"}||{"key":"Designator","value":"TP8","parentId":"ccc5c86cd73c4cae"}|
+{"type":"ATTR","ticket":169,"id":"f8332bbe602d49c1"}||{"key":"Value","value":"TestPoint","parentId":"ccc5c86cd73c4cae"}|
+{"type":"COMPONENT","ticket":170,"id":"a746c2e397404463"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":171,"id":"5938cc25eb234f66"}||{"key":"Designator","value":"TP9","parentId":"a746c2e397404463"}|
+{"type":"ATTR","ticket":172,"id":"bf6e77589be4476e"}||{"key":"Value","value":"TestPoint","parentId":"a746c2e397404463"}|
+{"type":"COMPONENT","ticket":173,"id":"94f2cfcc98734de6"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":174,"id":"3fc4bf5e3e7b43b2"}||{"key":"Designator","value":"TP10","parentId":"94f2cfcc98734de6"}|
+{"type":"ATTR","ticket":175,"id":"2afa52d46425459a"}||{"key":"Value","value":"TestPoint","parentId":"94f2cfcc98734de6"}|
+{"type":"COMPONENT","ticket":176,"id":"259cb157f4244b38"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":177,"id":"4bbae66728e342af"}||{"key":"Designator","value":"TP11","parentId":"259cb157f4244b38"}|
+{"type":"ATTR","ticket":178,"id":"81748abfdc5f4290"}||{"key":"Value","value":"TestPoint","parentId":"259cb157f4244b38"}|
+{"type":"COMPONENT","ticket":179,"id":"c44bc5b3e26d41e7"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":180,"id":"13bcef4c2ab644b2"}||{"key":"Designator","value":"TP12","parentId":"c44bc5b3e26d41e7"}|
+{"type":"ATTR","ticket":181,"id":"c822b31a202547da"}||{"key":"Value","value":"TestPoint","parentId":"c44bc5b3e26d41e7"}|
+{"type":"COMPONENT","ticket":182,"id":"b0ca715078674a00"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":183,"id":"2492052464cd421c"}||{"key":"Designator","value":"TP13","parentId":"b0ca715078674a00"}|
+{"type":"ATTR","ticket":184,"id":"47477883b9a9415d"}||{"key":"Value","value":"TestPoint","parentId":"b0ca715078674a00"}|
+{"type":"COMPONENT","ticket":185,"id":"0e7bd6afdc38491a"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":186,"id":"3a60be6d36b64140"}||{"key":"Designator","value":"TP14","parentId":"0e7bd6afdc38491a"}|
+{"type":"ATTR","ticket":187,"id":"6a3a3651ce2d4f4d"}||{"key":"Value","value":"TestPoint","parentId":"0e7bd6afdc38491a"}|
+{"type":"COMPONENT","ticket":188,"id":"1c227259f25a4a96"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":189,"id":"b4e6cb019b11486b"}||{"key":"Designator","value":"TP15","parentId":"1c227259f25a4a96"}|
+{"type":"ATTR","ticket":190,"id":"aded44720e28410f"}||{"key":"Value","value":"TestPoint","parentId":"1c227259f25a4a96"}|
+{"type":"COMPONENT","ticket":191,"id":"45c27629627c40ec"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":192,"id":"e62702b1fe19418f"}||{"key":"Designator","value":"TP16","parentId":"45c27629627c40ec"}|
+{"type":"ATTR","ticket":193,"id":"b41faff630114e66"}||{"key":"Value","value":"TestPoint","parentId":"45c27629627c40ec"}|
+{"type":"COMPONENT","ticket":194,"id":"b3bcdd80adc84912"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":195,"id":"55b00e0c72c94577"}||{"key":"Designator","value":"TP17","parentId":"b3bcdd80adc84912"}|
+{"type":"ATTR","ticket":196,"id":"e77222c1e59b4af6"}||{"key":"Value","value":"TestPoint","parentId":"b3bcdd80adc84912"}|
+{"type":"COMPONENT","ticket":197,"id":"150fd2bd5183464d"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":198,"id":"996335ed57544e49"}||{"key":"Designator","value":"TP18","parentId":"150fd2bd5183464d"}|
+{"type":"ATTR","ticket":199,"id":"502037de3f2e4c21"}||{"key":"Value","value":"TestPoint","parentId":"150fd2bd5183464d"}|
+{"type":"COMPONENT","ticket":200,"id":"d4f964fbc68745ef"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":201,"id":"644fc66f08894450"}||{"key":"Designator","value":"TP19","parentId":"d4f964fbc68745ef"}|
+{"type":"ATTR","ticket":202,"id":"1fc5ea2c97744f52"}||{"key":"Value","value":"TestPoint","parentId":"d4f964fbc68745ef"}|
+{"type":"COMPONENT","ticket":203,"id":"e4373290106f414f"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":204,"id":"e4ff540bb87d4b60"}||{"key":"Designator","value":"TP20","parentId":"e4373290106f414f"}|
+{"type":"ATTR","ticket":205,"id":"5d2b55b5573348a2"}||{"key":"Value","value":"TestPoint","parentId":"e4373290106f414f"}|
+{"type":"COMPONENT","ticket":206,"id":"5442517fcb214b05"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":207,"id":"4ac3f3b9585b47d3"}||{"key":"Designator","value":"TP21","parentId":"5442517fcb214b05"}|
+{"type":"ATTR","ticket":208,"id":"33407c91cfd846a7"}||{"key":"Value","value":"TestPoint","parentId":"5442517fcb214b05"}|
+{"type":"COMPONENT","ticket":209,"id":"73a2da880b72456c"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":210,"id":"0aea9fb61b104677"}||{"key":"Designator","value":"TP22","parentId":"73a2da880b72456c"}|
+{"type":"ATTR","ticket":211,"id":"aecdfab225274df2"}||{"key":"Value","value":"TestPoint","parentId":"73a2da880b72456c"}|
+{"type":"COMPONENT","ticket":212,"id":"61bd03be0ec54180"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":213,"id":"ddffccb8748249a4"}||{"key":"Designator","value":"TP23","parentId":"61bd03be0ec54180"}|
+{"type":"ATTR","ticket":214,"id":"00ef1058c04e4313"}||{"key":"Value","value":"TestPoint","parentId":"61bd03be0ec54180"}|
+{"type":"COMPONENT","ticket":215,"id":"1370ed2d1911465c"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":216,"id":"3d0077a8a0a04e9a"}||{"key":"Designator","value":"TP24","parentId":"1370ed2d1911465c"}|
+{"type":"ATTR","ticket":217,"id":"b4f277334b954de4"}||{"key":"Value","value":"TestPoint","parentId":"1370ed2d1911465c"}|
+{"type":"COMPONENT","ticket":218,"id":"1760714a6fbb4757"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":219,"id":"24695f6dd21b4c4e"}||{"key":"Designator","value":"TP25","parentId":"1760714a6fbb4757"}|
+{"type":"ATTR","ticket":220,"id":"7973f0bc4b9e4a9f"}||{"key":"Value","value":"TestPoint","parentId":"1760714a6fbb4757"}|
+{"type":"NET","ticket":221,"id":"a5dbe7a4bc1c4f4a"}||{"name":"VCC","members":[]}|
+{"type":"NET","ticket":222,"id":"9be75aab3d2740e9"}||{"name":"GND","members":[]}|
+{"type":"NET","ticket":223,"id":"8649b94fa59e4328"}||{"name":"LED_ANODE","members":[]}|
+{"type":"NET","ticket":224,"id":"02b346340da346ea"}||{"name":"LED_CATHODE","members":[]}|
+{"type":"NET","ticket":225,"id":"91fe5250be57415a"}||{"name":"NET_1","members":[]}|
+{"type":"NET","ticket":226,"id":"f53e675e2f8941f0"}||{"name":"NET_2","members":[]}|
+{"type":"NET","ticket":227,"id":"7f536796dc184290"}||{"name":"NET_3","members":[]}|
+{"type":"NET","ticket":228,"id":"19d734f7226946b6"}||{"name":"NET_4","members":[]}|
+{"type":"NET","ticket":229,"id":"4abd09db37224bc5"}||{"name":"NET_5","members":[]}|
+{"type":"NET","ticket":230,"id":"61e6be615e4144d9"}||{"name":"NET_6","members":[]}|
+{"type":"NET","ticket":231,"id":"df6de5d9d94e41f2"}||{"name":"NET_7","members":[]}|
+{"type":"NET","ticket":232,"id":"3531bd8081d24250"}||{"name":"NET_8","members":[]}|
+{"type":"NET","ticket":233,"id":"c0c9b92a6de647a8"}||{"name":"NET_9","members":[]}|
+{"type":"NET","ticket":234,"id":"46958c2ef3464aed"}||{"name":"NET_10","members":[]}|
+{"type":"NET","ticket":235,"id":"acffe7a4d53948fc"}||{"name":"NET_11","members":[]}|
+{"type":"NET","ticket":236,"id":"604cce3f44544524"}||{"name":"NET_12","members":[]}|
+{"type":"NET","ticket":237,"id":"4e9efd9af064474b"}||{"name":"NET_13","members":[]}|
+{"type":"NET","ticket":238,"id":"9d31e6eb4d1e459a"}||{"name":"NET_14","members":[]}|
+{"type":"NET","ticket":239,"id":"3198b229f9af412d"}||{"name":"NET_15","members":[]}|
+{"type":"NET","ticket":240,"id":"2949869544934c41"}||{"name":"NET_16","members":[]}|
+{"type":"NET","ticket":241,"id":"3cf6854fe8d1493a"}||{"name":"NET_17","members":[]}|
+{"type":"NET","ticket":242,"id":"23162705b4784980"}||{"name":"NET_18","members":[]}|
+{"type":"NET","ticket":243,"id":"942184367e3f499d"}||{"name":"NET_19","members":[]}|
+{"type":"NET","ticket":244,"id":"4f0cbf85cb334486"}||{"name":"NET_20","members":[]}|
+{"type":"NET","ticket":245,"id":"d5962d9f488448df"}||{"name":"NET_21","members":[]}|
+{"type":"NET","ticket":246,"id":"0c964324babd4391"}||{"name":"NET_22","members":[]}|
+{"type":"NET","ticket":247,"id":"e625f68f320e4bba"}||{"name":"NET_23","members":[]}|
+{"type":"NET","ticket":248,"id":"b0ad2f3af7344d9c"}||{"name":"NET_24","members":[]}|

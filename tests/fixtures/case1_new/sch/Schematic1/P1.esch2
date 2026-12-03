@@ -1,0 +1,40 @@
+{"type":"DOCHEAD","ticket":1,"id":"f8b676ce51224792"}||{"docType":"SCH_PAGE","uuid":"1de6919fdbeb404a"}|
+{"type":"COMPONENT","ticket":2,"id":"e7cdaf1fe05f411e"}||{"partId":"C25804.1","x":400,"y":610}|
+{"type":"ATTR","ticket":3,"id":"61b934e33c764ec4"}||{"key":"Designator","value":"R1","parentId":"e7cdaf1fe05f411e"}|
+{"type":"ATTR","ticket":4,"id":"a2368b9d4a1b4c6f"}||{"key":"Value","value":"2.2kOhm","parentId":"e7cdaf1fe05f411e"}|
+{"type":"ATTR","ticket":5,"id":"52b405f5d6f641cb"}||{"key":"Supplier Part","value":"C25804","parentId":"e7cdaf1fe05f411e"}|
+{"type":"COMPONENT","ticket":6,"id":"91d1475535aa4bd6"}||{"partId":"C2977051.1","x":400,"y":610}|
+{"type":"ATTR","ticket":7,"id":"c173735d11b04bd7"}||{"key":"Designator","value":"U1","parentId":"91d1475535aa4bd6"}|
+{"type":"ATTR","ticket":8,"id":"708040ed944d4aec"}||{"key":"Value","value":"CH32V203C8T6","parentId":"91d1475535aa4bd6"}|
+{"type":"ATTR","ticket":9,"id":"8c372fa0ed424143"}||{"key":"Supplier Part","value":"C2977051","parentId":"91d1475535aa4bd6"}|
+{"type":"COMPONENT","ticket":10,"id":"c6f2c8c836104e1e"}||{"partId":"C14663.1","x":400,"y":610}|
+{"type":"ATTR","ticket":11,"id":"0325f38ab7ed4444"}||{"key":"Designator","value":"C1","parentId":"c6f2c8c836104e1e"}|
+{"type":"ATTR","ticket":12,"id":"244fcb3fd3364c0b"}||{"key":"Value","value":"100nF","parentId":"c6f2c8c836104e1e"}|
+{"type":"ATTR","ticket":13,"id":"c9d3547f29f54c44"}||{"key":"Supplier Part","value":"C14663","parentId":"c6f2c8c836104e1e"}|
+{"type":"COMPONENT","ticket":14,"id":"f98cd4bfe25b46f9"}||{"partId":"C2286.1","x":400,"y":610}|
+{"type":"ATTR","ticket":15,"id":"8aec583f9b0f4822"}||{"key":"Designator","value":"D1","parentId":"f98cd4bfe25b46f9"}|
+{"type":"ATTR","ticket":16,"id":"1eb8054c463241a2"}||{"key":"Value","value":"LED_RED","parentId":"f98cd4bfe25b46f9"}|
+{"type":"ATTR","ticket":17,"id":"440dbce6aec947d4"}||{"key":"Supplier Part","value":"C2286","parentId":"f98cd4bfe25b46f9"}|
+{"type":"COMPONENT","ticket":18,"id":"3a192277c92c499f"}||{"partId":"C165077.1","x":400,"y":610}|
+{"type":"ATTR","ticket":19,"id":"aec8c6f7ac264c37"}||{"key":"Designator","value":"J1","parentId":"3a192277c92c499f"}|
+{"type":"ATTR","ticket":20,"id":"f82f51c659754085"}||{"key":"Value","value":"USB_C","parentId":"3a192277c92c499f"}|
+{"type":"ATTR","ticket":21,"id":"673b8252c8db48f5"}||{"key":"Supplier Part","value":"C165077","parentId":"3a192277c92c499f"}|
+{"type":"COMPONENT","ticket":22,"id":"44fa06680e584f19"}||{"partId":"C25804.1","x":400,"y":610}|
+{"type":"ATTR","ticket":23,"id":"7563b85d1fed46e5"}||{"key":"Designator","value":"R2","parentId":"44fa06680e584f19"}|
+{"type":"ATTR","ticket":24,"id":"d6bde462df68433f"}||{"key":"Value","value":"10kOhm","parentId":"44fa06680e584f19"}|
+{"type":"ATTR","ticket":25,"id":"91f269d8e4bf4d0b"}||{"key":"Supplier Part","value":"C25804","parentId":"44fa06680e584f19"}|
+{"type":"COMPONENT","ticket":26,"id":"140f5480c4864484"}||{"partId":"C19702.1","x":400,"y":610}|
+{"type":"ATTR","ticket":27,"id":"2a3e8550b45d41b2"}||{"key":"Designator","value":"C2","parentId":"140f5480c4864484"}|
+{"type":"ATTR","ticket":28,"id":"24b068a17da14fa5"}||{"key":"Value","value":"1uF","parentId":"140f5480c4864484"}|
+{"type":"ATTR","ticket":29,"id":"afb590356a374c04"}||{"key":"Supplier Part","value":"C19702","parentId":"140f5480c4864484"}|
+{"type":"COMPONENT","ticket":30,"id":"05237b81c835499f"}||{"partId":"C99000.1","x":400,"y":610}|
+{"type":"ATTR","ticket":31,"id":"a9d3833b86f64667"}||{"key":"Designator","value":"L1","parentId":"05237b81c835499f"}|
+{"type":"ATTR","ticket":32,"id":"96bf1cd55c2e4393"}||{"key":"Value","value":"10uH","parentId":"05237b81c835499f"}|
+{"type":"ATTR","ticket":33,"id":"b52e0aa9656441fe"}||{"key":"Supplier Part","value":"C99000","parentId":"05237b81c835499f"}|
+{"type":"COMPONENT","ticket":34,"id":"98e43e60a59744f7"}||{"partId":".1","x":400,"y":610}|
+{"type":"ATTR","ticket":35,"id":"0d10567d486e42c0"}||{"key":"Designator","value":"TP1","parentId":"98e43e60a59744f7"}|
+{"type":"ATTR","ticket":36,"id":"2eae026999dd455b"}||{"key":"Value","value":"TestPoint","parentId":"98e43e60a59744f7"}|
+{"type":"NET","ticket":37,"id":"f9e03c85e9c44356"}||{"name":"VCC","members":[]}|
+{"type":"NET","ticket":38,"id":"20b4191707264fee"}||{"name":"GND","members":[]}|
+{"type":"NET","ticket":39,"id":"c541ecbb5dc248e8"}||{"name":"LED_ANODE","members":[]}|
+{"type":"NET","ticket":40,"id":"566ea91614264efa"}||{"name":"LED_CATHODE","members":[]}|

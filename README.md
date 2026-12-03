@@ -1,0 +1,65 @@
+# EDA 工程变更审查 MCP（eda-diff-mcp）
+
+> 给 `.eprj3` 工程做 git diff：输入两个版本，输出结构化 ECO 报告 + 高风险变更告警。
+
+## 一句话定位
+
+AI 辅助改版之后，工程师最怕的是"它到底动了哪里"。本项目直接解析嘉立创EDA专业版的 `.eprj3` 文件夹工程，对两个版本做**器件级、网络级、叠层级**的结构化 diff，把无声的工程改动变成可审阅的变更清单，并自动标记高风险操作（电源网络断裂、去耦电容被删、关键约束丢失等）。
+
+## 为什么需要它
+
+- AI 生成/改版工程时，网表与 BOM 每次都可能不同，人工核对几百个器件不现实。
+- 官方灵感库第 2 项「AI 辅助工程改版」明确要求输出完整 ECO 变更记录，但缺少独立的审查工具。
+- 现有开源项目（easyeda-agent、easyeda-cli-skill）聚焦"从零画板"和"驱动 CLI"，不做版本对比。
+
+## 核心能力（MCP 工具）
+
+| 工具 | 输入 | 输出 |
+|---|---|---|
+| `diff_projects` | 旧工程目录 + 新工程目录 | 器件增删改、网络变化、层变化、属性变更的 JSON 报告 |
+| `check_high_risk` | diff 结果 | 高风险变更列表（电源网络断开、去耦删除、关键器件消失等） |
+| `explain_change` | 单条变更 | 面向工程师的自然语言解释与复查建议 |
+
+## 技术原理
+
+`.eprj3` 是嘉立创EDA专业版的**文件夹工程格式**，本质是 JSON / 纯文本，每行一条记录：
+
+```
+{"type":"COMPONENT","ticket":3,"id":"a1b2..."}||{"partId":"...","x":400,"y":610}| 
+```
+
+`.esch2` / `.epcb2` / `.epan2` 共用该记录格式，按 `DOCHEAD` 分段。项目直接静态解析这些文件，提取 `COMPONENT` / `ATTR` / `WIRE` / `LINE` / `NET` / `PAD_NET` / `LAYER` / `RULE` 等记录，构建工程指纹后做结构化比对。
+
+**不依赖预设结果、不依赖假数据**——全部来自真实工程文件。可选通过 `lceda-pro` CLI 读取编辑器实时数据作为增强。
+
+## 快速开始
+
+```bash
+pip install -e .
+python -m eda_diff.cli diff tests/fixtures/case1_old tests/fixtures/case1_new
+python -m eda_diff.cli risk tests/fixtures/case1_old tests/fixtures/case1_new --format markdown
+```
+
+MCP Server：
+
+```bash
+python -m eda_diff.server
+```
+
+## 测试案例
+
+详见 [docs/测试案例设计.md](docs/测试案例设计.md)。三个案例覆盖：无害改版 / 有害改版 / 大版本迁移。
+
+## 目标验收表
+
+详见 [docs/目标验收表.md](docs/目标验收表.md)。
+
+## 参赛信息
+
+- 赛道：工具生态赛道
+- 报名时间：2026-12-03 — 2027-02-12
+- 统一参赛话题（两处官方文案不一致，最终以报名页为准）：
+  - `#嘉立创EDA AI生态热身赛`
+  - `#嘉立创EDA CLI API AI硬件开发工具生态热身赛`
+
+#嘉立创EDA AI生态热身赛

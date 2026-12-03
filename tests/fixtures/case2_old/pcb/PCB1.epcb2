@@ -1,0 +1,6 @@
+{"type":"DOCHEAD","ticket":1,"id":"493b1a543cc44ba0"}||{"docType":"PCB","uuid":"9e630576899d4709"}|
+{"type":"LAYER","ticket":2,"id":"c5076296a62e4694"}||{"name":"L1"}|
+{"type":"LAYER","ticket":3,"id":"0166c5485ab44bf4"}||{"name":"In1_GND"}|
+{"type":"LAYER","ticket":4,"id":"4ebf760407bc4235"}||{"name":"In2_3V3"}|
+{"type":"LAYER","ticket":5,"id":"161c8dac7c8a45d0"}||{"name":"L4"}|
+{"type":"RULE","ticket":6,"id":"e726315e6ab64bea"}||{"name":"trace_width","value":"0.25mm"}|

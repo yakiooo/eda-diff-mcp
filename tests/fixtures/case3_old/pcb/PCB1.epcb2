@@ -1,0 +1,4 @@
+{"type":"DOCHEAD","ticket":1,"id":"bb08915942654fbe"}||{"docType":"PCB","uuid":"cc57f36e08a843bd"}|
+{"type":"LAYER","ticket":2,"id":"80795a5a464e4e17"}||{"name":"L1"}|
+{"type":"LAYER","ticket":3,"id":"433efe3139a846bf"}||{"name":"L2"}|
+{"type":"RULE","ticket":4,"id":"ac7b925d846947b2"}||{"name":"trace_width","value":"0.25mm"}|
