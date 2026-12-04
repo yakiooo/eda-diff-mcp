@@ -82,6 +82,7 @@ python -m eda_diff.server
 | 运行命令 | `EDA_DIFF_LLM_KEY=<key> PYTHONPATH=src python -c "from eda_diff.server import call_tool; print(call_tool('explain_change',{'change':{'kind':'component_removed','target':'C3','severity':'high','detail':{'value':'100nF'}}}))"` |
 | 预期结果 | 输出人话解释「删除去耦电容C3，属高风险操作……建议复查是否为有意降本」，并标注 `[解释来源: 火山引擎方舟 / 豆包 / doubao-seed-2-0-mini-260428]` |
 | 降级验证 | 不设 `EDA_DIFF_LLM_KEY` 时自动输出内置规则解释，核心功能零依赖可用 |
+| 换模型兼容性验证 | 将 `EDA_DIFF_LLM_MODEL` 改为其它模型名（含不可用的模型名）后，`explain_change` 自动降级为规则解释，**工具仍正常运行、不报错**。模型通过环境变量切换，换厂商只需改 `EDA_DIFF_LLM_BASE` / `EDA_DIFF_LLM_MODEL`，无需改代码，符合 FAQ 第 7 条"更换模型后作品仍能实际运行并保持可用效果" |
 
 ### 真实工程验证
 
