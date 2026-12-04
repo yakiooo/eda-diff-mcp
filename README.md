@@ -78,8 +78,6 @@ python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/ca
 
 - 赛道：工具生态赛道
 - 报名时间：2026-12-03 — 2027-02-12
-- 统一参赛话题（两处官方文案不一致，最终以报名页为准）：
-  - `#嘉立创EDA AI生态热身赛`
-  - `#嘉立创EDA CLI API AI硬件开发工具生态热身赛`
+- 统一参赛话题（以灵感库"提交时须保留的统一参赛话题"为准）：`#嘉立创EDA CLI API AI硬件开发工具生态热身赛`
 
-#嘉立创EDA AI生态热身赛
+#嘉立创EDA CLI API AI硬件开发工具生态热身赛
