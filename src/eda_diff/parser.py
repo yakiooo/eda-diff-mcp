@@ -251,7 +251,11 @@ def parse_project(root: str | Path) -> ProjectSnapshot:
                     snapshot.rules[key] = payload
 
             # Commit components once all ATTR records of this document are applied.
+            # Skip placeholders (title-block frames, delete tombstones): they carry
+            # no designator, value, or supplier part — a real component has at least one.
             for comp in local_components.values():
+                if not (comp.designator or comp.value or comp.supplier_part):
+                    continue
                 key = f"{source}:{doc.uuid}:{comp.id}"
                 snapshot.components.setdefault(key, comp)
 

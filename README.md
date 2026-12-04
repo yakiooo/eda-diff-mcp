@@ -52,14 +52,23 @@ python -m eda_diff.server
 
 ### 真实工程验证
 
-`tests/fixtures/real/case1_old` 与 `case1_new` 是通过 `lceda-pro` CLI 实际创建、
-修改并落盘的 `.eprj3` 工程（JLCEDA Pro 4.1.123），不是手工构造的假数据。
+`tests/fixtures/real/` 下的工程对是通过 `lceda-pro` CLI 实际创建、修改并落盘的
+`.eprj3` 工程（JLCEDA Pro 4.1.123），不是手工构造的假数据。
 
 ```bash
+# 无害改版
 python -m eda_diff.cli risk tests/fixtures/real/case1_old tests/fixtures/real/case1_new
+# 有害改版（核心演示）
+python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/case2_new --format markdown
 ```
 
-实测结果：正确检出 R1 由 1kΩ 改为 2.2kΩ、新增 R2（10kΩ），风险等级 CLEAN。
+实测结果：
+- case1：正确检出 R1 由 1kΩ 改为 2.2kΩ、新增 R2（10kΩ），风险等级 CLEAN。
+- case2：删除去耦电容 C3（100nF）后，命中高危 `DECOUPLING_REMOVED`，风险等级 HIGH。
+
+## 演示视频
+
+录制脚本见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、口播文案与核心镜头提示。
 
 ## 目标验收表
 
