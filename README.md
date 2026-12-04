@@ -62,6 +62,27 @@ python -m eda_diff.server
 
 详见 [docs/测试案例设计.md](docs/测试案例设计.md)。三个案例覆盖：无害改版 / 有害改版 / 大版本迁移。
 
+| 案例 | 运行命令 | 预期结果 |
+|---|---|---|
+| case1 无害改版 | `python -m eda_diff.cli risk tests/fixtures/case1_old tests/fixtures/case1_new` | 检出 R1 值变更 + TP1 新增，风险等级 **CLEAN**，无误报 |
+| case2 有害改版 | `python -m eda_diff.cli risk tests/fixtures/case2_old tests/fixtures/case2_new --format markdown` | 检出 C3 删除，命中 **HIGH / DECOUPLING_REMOVED** |
+| case3 大版本迁移 | `python -m eda_diff.cli risk tests/fixtures/case3_old tests/fixtures/case3_new` | 检出主控型号变更 + 25 增 6 删 + 叠层 2→4，命中 **MEDIUM / STACKUP_CHANGED** |
+
+安装步骤见上方「快速开始」。全部案例可用 `python -m unittest discover -s tests -v` 一键回归（当前 8 项通过）。
+
+### 模型接入验证记录
+
+按赛事「提交什么」要求，列出已实测通过的厂商、模型、样例与命令：
+
+| 项目 | 内容 |
+|---|---|
+| 厂商 | 火山引擎方舟（Volcengine Ark） |
+| 模型名称及版本 | `doubao-seed-2-0-mini-260428` |
+| 测试样例 | 变更 `{"kind":"component_removed","target":"C3","severity":"high","detail":{"value":"100nF"}}` |
+| 运行命令 | `EDA_DIFF_LLM_KEY=<key> PYTHONPATH=src python -c "from eda_diff.server import call_tool; print(call_tool('explain_change',{'change':{'kind':'component_removed','target':'C3','severity':'high','detail':{'value':'100nF'}}}))"` |
+| 预期结果 | 输出人话解释「删除去耦电容C3，属高风险操作……建议复查是否为有意降本」，并标注 `[解释来源: 火山引擎方舟 / 豆包 / doubao-seed-2-0-mini-260428]` |
+| 降级验证 | 不设 `EDA_DIFF_LLM_KEY` 时自动输出内置规则解释，核心功能零依赖可用 |
+
 ### 真实工程验证
 
 `tests/fixtures/real/` 下的工程对是通过 `lceda-pro` CLI 实际创建、修改并落盘的
@@ -90,6 +111,8 @@ python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/ca
 
 - 赛道：工具生态赛道
 - 报名时间：2026-12-03 — 2027-02-12
-- 统一参赛话题（以灵感库"提交时须保留的统一参赛话题"为准）：`#嘉立创EDA CLI API AI硬件开发工具生态热身赛`
+- 统一参赛话题（官方两处文案不一致，**两处均完整保留以通过核验**）：
+  - `#嘉立创EDA AI生态热身赛`（活动页提交区，标注必填、带一键复制）
+  - `#嘉立创EDA CLI API AI硬件开发工具生态热身赛`（灵感库）
 
-#嘉立创EDA CLI API AI硬件开发工具生态热身赛
+#嘉立创EDA AI生态热身赛 #嘉立创EDA CLI API AI硬件开发工具生态热身赛
