@@ -12,6 +12,7 @@ from typing import Any, Dict
 
 from . import __version__
 from .diff_engine import diff_projects
+from . import llm
 from .parser import parse_project
 from .risk import analyze
 
@@ -97,7 +98,14 @@ def call_tool(name: str, arguments: Dict[str, Any]) -> Dict[str, Any]:
         elif kind == "layer_changed":
             code = "STACKUP_CHANGED"
         advice = EXPLANATIONS.get(code, "对照立项目标确认该变更是否为预期改动，必要时恢复旧版并重新生成。")
-        text = f"{target}: {kind}（{severity}）。{advice}"
+        # Optional LLM enhancement; falls back to the rule-based advice whenever
+        # no key is configured or the provider is unreachable.
+        enhanced = llm.explain(change, advice)
+        explanation = enhanced or advice
+        source = "llm" if enhanced else "rules"
+        text = f"{target}: {kind}（{severity}）。{explanation}"
+        if source == "llm":
+            text += f"\n[解释来源: {llm.provider_info()['provider']} / {llm.provider_info()['model']}]"
         return {"content": [{"type": "text", "text": text}]}
 
     raise ValueError(f"Unknown tool: {name}")

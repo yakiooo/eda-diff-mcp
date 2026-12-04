@@ -18,7 +18,7 @@ AI 辅助改版之后，工程师最怕的是"它到底动了哪里"。本项目
 |---|---|---|
 | `diff_projects` | 旧工程目录 + 新工程目录 | 器件增删改、网络变化、层变化、属性变更的 JSON 报告 |
 | `check_high_risk` | diff 结果 | 高风险变更列表（电源网络断开、去耦删除、关键器件消失等） |
-| `explain_change` | 单条变更 | 面向工程师的自然语言解释与复查建议 |
+| `explain_change` | 单条变更 | 面向工程师的自然语言解释与复查建议（可选接入豆包大模型增强，未配置时自动降级为规则解释） |
 
 ## 技术原理
 
@@ -31,6 +31,18 @@ AI 辅助改版之后，工程师最怕的是"它到底动了哪里"。本项目
 `.esch2` / `.epcb2` / `.epan2` 共用该记录格式，按 `DOCHEAD` 分段。项目直接静态解析这些文件，提取 `COMPONENT` / `ATTR` / `WIRE` / `LINE` / `NET` / `PAD_NET` / `LAYER` / `RULE` 等记录，构建工程指纹后做结构化比对。
 
 **不依赖预设结果、不依赖假数据**——全部来自真实工程文件。可选通过 `lceda-pro` CLI 读取编辑器实时数据作为增强。
+
+### 可选大模型增强
+
+`explain_change` 支持接入 OpenAI 兼容接口做自然语言解释（已用**火山引擎方舟 / 豆包 `doubao-seed-2-0-mini-260428`** 实测）。零第三方依赖，仅用标准库 `urllib`。
+
+```bash
+export EDA_DIFF_LLM_KEY=<你的APIKey>          # 只从环境变量读，不写入任何文件
+export EDA_DIFF_LLM_MODEL=doubao-seed-2-0-mini-260428
+python -m eda_diff.cli provider               # 查看接入状态（不打印 key）
+```
+
+未配置 key 或调用失败时自动降级到内置规则解释，**核心 diff 功能完全不受影响**。key 不入库、不落盘、不打印。
 
 ## 快速开始
 

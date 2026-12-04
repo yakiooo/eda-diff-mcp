@@ -95,5 +95,39 @@ class MCPTests(unittest.TestCase):
         self.assertEqual(payload["risk_level"], "HIGH")
 
 
+class LLMEnhancementTests(unittest.TestCase):
+    """The optional LLM layer must never break the zero-dependency core."""
+
+    def test_no_key_degrades_to_rules(self):
+        import os
+        from unittest.mock import patch
+
+        from eda_diff.server import call_tool
+
+        change = {
+            "kind": "component_removed",
+            "target": "C3",
+            "severity": "high",
+            "detail": {"value": "100nF"},
+        }
+        env = dict(os.environ)
+        env.pop("EDA_DIFF_LLM_KEY", None)
+        with patch.dict(os.environ, env, clear=True):
+            text = call_tool("explain_change", {"change": change})["content"][0]["text"]
+        self.assertIn("去耦电容被删除", text)
+        self.assertNotIn("解释来源", text)
+
+    def test_explain_returns_none_without_key(self):
+        import os
+        from unittest.mock import patch
+
+        from eda_diff import llm
+
+        env = dict(os.environ)
+        env.pop("EDA_DIFF_LLM_KEY", None)
+        with patch.dict(os.environ, env, clear=True):
+            self.assertIsNone(llm.explain({"kind": "x"}, "advice"))
+
+
 if __name__ == "__main__":
     unittest.main()

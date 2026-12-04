@@ -37,6 +37,7 @@ def _build_parser() -> argparse.ArgumentParser:
         p.add_argument("--format", choices=("json", "markdown"), default="markdown")
 
     sub.add_parser("mcp", help="Run the MCP server over stdio")
+    sub.add_parser("provider", help="Show optional LLM provider status (no secrets)")
     return parser
 
 
@@ -52,6 +53,12 @@ def main(argv: Optional[list[str]] = None) -> int:
         from .server import main as server_main
 
         server_main()
+        return 0
+
+    if args.command == "provider":
+        from .llm import provider_info
+
+        _emit(json.dumps(provider_info(), ensure_ascii=False, indent=2))
         return 0
 
     diff = diff_projects(parse_project(args.old), parse_project(args.new))
