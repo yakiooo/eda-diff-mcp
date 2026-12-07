@@ -102,7 +102,9 @@ python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/ca
 
 ## 演示视频
 
-录制脚本见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、口播文案与核心镜头提示。
+成片见 `docs/demo.mp4`（约 65 秒，1280×720，中文字幕），内容全部来自真实命令输出，非摆拍。可用 `python scripts/render_demo_video.py` 复现生成。
+
+录制脚本与发布说明见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、字幕文案与话题发布要求。上传视频平台后在标题/简介原样带上话题 `#嘉立创EDA AI生态热身赛`。
 
 ## 目标验收表
 
