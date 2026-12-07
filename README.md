@@ -102,7 +102,7 @@ python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/ca
 
 ## 演示视频
 
-成片见 `docs/demo.mp4`（约 65 秒，1280×720，中文字幕），内容全部来自真实命令输出，非摆拍。可用 `python scripts/render_demo_video.py` 复现生成。
+成片见 `docs/demo.mp4`（约 58 秒，1600×980）——**真实终端录屏**：打开 cmd 窗口逐条执行命令，抓取真实屏幕像素录制，能看到命令输入与输出全过程，非渲染、非摆拍。核心演示命中 `DECOUPLING_REMOVED` 高危告警，并展示豆包模型解释与无 key 自动降级。可用 `python scripts/record_live.py` 复现（需 pyautogui + ffmpeg）。
 
 录制脚本与发布说明见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、字幕文案与话题发布要求。上传视频平台后在标题/简介原样带上话题 `#嘉立创EDA AI生态热身赛`。
 
