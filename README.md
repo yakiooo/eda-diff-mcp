@@ -102,12 +102,13 @@ python -m eda_diff.cli risk tests/fixtures/real/case2_old tests/fixtures/real/ca
 
 ## 演示视频
 
-成片见 `docs/demo.mp4`（约 34 秒，1600×1000）——**嘉立创 EDA 界面 + 终端同屏真实录屏**：上半屏是 EDA 专业版里打开的真实 `.eprj3` 原理图，下半屏终端逐条敲命令。能看到完整因果链：`rec_eda_action.py list` 列出 U1/R1/C3 → `delete-c3` 通过 `lceda-pro invoke` 删除去耦电容，**上方原理图里 C3 符号当场消失** → `save` 落盘 → `eda_diff.cli risk` 命中 `DECOUPLING_REMOVED` 高危告警（器件 3→2）→ 豆包模型解释 → 8 项测试 OK。全部为真实屏幕像素录制，非渲染、非摆拍。
+成片见 `docs/demo.mp4`（约 34 秒，1600×1130，已烧录中文字幕）——**嘉立创 EDA 界面 + 终端同屏真实录屏**：上半屏是 EDA 专业版里打开的真实 `.eprj3` 原理图，下半屏终端逐条敲命令。能看到完整因果链：`rec_eda_action.py list` 列出 U1/R1/C3 → `delete-c3` 通过 `lceda-pro invoke` 删除去耦电容，**上方原理图里 C3 符号当场消失** → `save` 落盘 → `eda_diff.cli risk` 命中 `DECOUPLING_REMOVED` 高危告警（器件 3→2）→ 豆包模型解释 → 8 项测试 OK。全部为真实屏幕像素录制，非渲染、非摆拍。
 
-- 复现：`python scripts/record_gui.py`（需先 `lceda-pro open --path <工程>` 打开可见窗口、关闭版本弹窗，并把 session id 写入 `.rec_session`；依赖 pyautogui + ffmpeg）。
-- 备选：纯终端版见 `docs/demo_terminal.mp4`（58 秒），仅命令行无 EDA 画面，可用 `python scripts/record_live.py` 复现。
+- **字幕**：`python scripts/add_subtitles.py` 用 ffmpeg/libass 把中文字幕烧进新增的底部黑条（不遮挡 EDA 原理图和终端输出），风险码黄色高亮，片尾带参赛话题与仓库地址；原始录屏备份在 `.cache/raw/`（不入库）。
+- 复现：`python scripts/record_gui.py`（需先 `lceda-pro open --path <工程>` 打开可见窗口、关闭版本弹窗，并把 session id 写入 `.rec_session`；依赖 pyautogui + ffmpeg），再执行 `python scripts/add_subtitles.py`。
+- 备选：纯终端版见 `docs/demo_terminal.mp4`（58 秒，1600×1110，同样带字幕），仅命令行无 EDA 画面，可用 `python scripts/record_live.py` 复现；其中显式演示了拔掉 key 后自动降级。
 
-录制脚本与发布说明见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、字幕文案与话题发布要求。上传视频平台后在标题/简介原样带上话题 `#嘉立创EDA AI生态热身赛`。
+录制脚本与发布说明见 [docs/演示视频脚本.md](docs/演示视频脚本.md)，含分镜表、字幕文案与话题发布要求。上传视频平台后在标题/简介原样带上话题 `#嘉立创EDA AI生态热身赛`（字幕片尾已带）。
 
 ## 目标验收表
 
